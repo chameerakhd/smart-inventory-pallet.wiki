@@ -1,6 +1,6 @@
 # API Integration
 
-## 📤 ESP32 → Backend
+## ESP32 → Backend
 
 - **Method**: HTTP POST
 - **URL**: `https://your-backend.com/api/pallet/update`
